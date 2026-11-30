@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#38d9f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0b0f"/>
+  <circle cx="980" cy="120" r="260" fill="#8b5cf6" opacity="0.12"/>
+  <path d="M90 120 L150 250 L190 170" fill="none" stroke="url(#g)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M290 120 L230 250 L190 170" fill="none" stroke="url(#g)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="420" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800" fill="#f5f7fa">Three Developers.</text>
+  <text x="90" y="510" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800" fill="url(#g)">One Vision.</text>
+  <text x="90" y="575" font-family="monospace" font-size="28" fill="#a0a8b7">VSV Code · websites · CRM · AI/ML · SEO</text>
+</svg>
